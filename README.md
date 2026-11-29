@@ -38,8 +38,6 @@ Plataforma desktop de memorização e inteligência com backend nativo em Rust, 
 **[toefl-prep-app](https://github.com/pedrogouveia001/toefl-prep-app)** — JavaScript (ES6+) · Web Speech API · Levenshtein Distance
 Aplicação web interativa e gamificada de preparação para o TOEFL iBT, com reconhecimento de fala no navegador para speaking drills e sintetizador de voz.
 
-**[criterial](https://github.com/pedrogouveia001/criterial)** — Tailwind CSS · Decision Science · Web UI
-Showcase e portal institucional da Criterial, demonstrando sistemas de inteligência de decisão multicritério e engenharia de software de alta performance.
 
 
 **Projetos profissionais** — repositórios privados, código proprietário
