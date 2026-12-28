@@ -1,69 +1,74 @@
 # Pedro Henrique Gouveia de Souza
 
-**AI Engineer & Backend Python — LLMs · Agentes · MCP · RAG · FastAPI · PostgreSQL · AWS**
+**Mercado Financeiro, Crédito, Risco & Dados · Engenheiro de Produção (UFPE) · Modelagem Quantitativa, Portfólio, Python, SQL & Excel/VBA · ANBIMA CPA (Jan/2027)**
 
-Recife, Pernambuco, Brasil (remoto ou Recife)
-[LinkedIn](https://www.linkedin.com/in/pedro-gouveia-7b81471b8) · [E-mail](mailto:pedrogouveia001@gmail.com)
+Recife, Pernambuco, Brasil (presencial/híbrido em Recife e RMR ou remoto no Brasil)
+[LinkedIn](https://www.linkedin.com/in/pedro-gouveia-7b81471b8) · [E-mail](mailto:pedrogouveia001@gmail.com) · [Organização criterial-br](https://github.com/criterial-br)
 
 ---
 
 ### O que eu faço
 
-Coloco backend Python e aplicações com LLM em produção: APIs em FastAPI, PostgreSQL bem modelado, agentes com ferramentas e testes que rodam contra banco real. Hoje trabalho num SaaS B2B multi-tenant (sob NDA) com FastAPI, PostgreSQL 16 e AWS, usando orquestração multiagente com Claude Code, servidores MCP próprios e revisão independente de código.
+Engenheiro de Produção pela UFPE com 4+ anos de atuação em modelagem quantitativa, seleção de portfólio, dados e sistemas de apoio à decisão em produção — direcionando minha carreira para o mercado financeiro e bancário (**Crédito, Risco, Dados/FP&A e Negócios/Relacionamento**).
 
-**Stack de trabalho**
+No meu TCC na UFPE, apliquei modelagem quantitativa diretamente ao setor bancário, estruturando uma análise multicritério de investimentos com **20 bancos avaliados sob 11 critérios financeiros**. Estou em reta final para a certificação **ANBIMA CPA** (exame previsto para janeiro de 2027).
+
+Hoje atuo (contrato PJ sob NDA estrito) na arquitetura de dados, backend, controles de acesso e automação de uma **plataforma SaaS B2B multi-tenant** em Python (FastAPI), PostgreSQL 16 e AWS.
+
+**Ferramentas & Stack**
 
 | | |
 | :--- | :--- |
-| **IA & agentes** | Orquestração multiagente (Claude Code, subagentes) · Model Context Protocol (servidores MCP) · RAG · integração de APIs de LLM · gestão de contexto |
-| **Backend** | Python 3.12 · FastAPI · Flask · SQLAlchemy 2 (async) · Pydantic v2 · Alembic · REST/OpenAPI · SSE · JWT + argon2 |
-| **Banco** | PostgreSQL 16 (Row Level Security, pgvector, JSONB, LISTEN/NOTIFY) · MySQL · SQLite (FTS5) · modelagem de dados |
-| **Teste & qualidade** | Pytest · pytest-asyncio · teste de integração contra banco real · Ruff |
-| **Nuvem & entrega** | AWS (ECS Fargate, RDS, S3, CloudFront) · Docker · GitHub Actions · Git/GitHub (PR, CODEOWNERS) |
-| **Também** | Node.js · React · TypeScript · NumPy · SciPy · Pandas · Delphi / Object Pascal |
+| **Finanças, Risco & Decisão** | Análise de Crédito · Gestão de Riscos · Seleção de Portfólio · FP&A · Análise Fundamentalista (B3) · Decisão Multicritério (MCDM) |
+| **Modelagem & Otimização** | Simulação de Monte Carlo · Programação Linear (`lp_solve`) · Algoritmos Genéticos Multiobjetivo (`NSGA-II`) · Análise de Sensibilidade |
+| **Dados & Analytics** | Excel / VBA · SQL (PostgreSQL 16, MySQL, SQLite FTS5) · Python (`Pandas`, `NumPy`, `SciPy`) · R |
+| **Backend, Governança & Cloud** | Python (`FastAPI`, `Flask`, `SQLAlchemy 2`, `Pydantic`) · Row Level Security (RLS) · LGPD · `Pytest` · AWS (`ECS Fargate`, `RDS`, `S3`, `CloudFront`) · LLMs/RAG · GitHub (`PRs`, `CODEOWNERS`, `CI/CD`) |
 
 ---
 
 ### Projetos em destaque
 
-**[claude-agent-coordinator](https://github.com/pedrogouveia001/claude-agent-coordinator)** — Node.js · Claude Code · MCP · 32 testes
-Um coordenador Claude Code headless atrás de vários bots do Telegram: responde direto, delega para subagentes especializados ou distribui e sintetiza. Inclui um servidor MCP de permissão que decide, chamada a chamada, o que um agente de navegador pode fazer (allowlist de hosts e ações, frases proibidas), e um quadro compartilhado entre agentes protegido contra injeção de prompt.
+**[sad-promethee-b3](https://github.com/criterial-br/sad-promethee-b3)** — Python · Finanças Quantitativas · PROMETHEE II · ROC
+Análise fundamentalista e ranqueamento multicritério de ações da B3 utilizando PROMETHEE II com pesos ROC (Rank Order Centroid).
 
-**[Cerebrum-IA](https://github.com/pedrogouveia001/Cerebrum-IA)** — Python · FastAPI · SQLite FTS5 · LLM · Pytest
-App de estudo que uso todo dia. Servidor FastAPI com repetição espaçada (FSRS), RAG local sem banco vetorial (PDFs → chunks → SQLite FTS5 com BM25, citando PDF e página) e um tutor com LLM que recebe os trechos recuperados e devolve ações estruturadas que o app aplica no banco.
+**[sad-smarter-b3](https://github.com/criterial-br/sad-smarter-b3)** — Python · Seleção de Portfólio · SMARTER
+Seleção de carteiras de ações da B3 utilizando o método multicritério SMARTER.
 
-**[rag-literature-portal](https://github.com/pedrogouveia001/rag-literature-portal)** — Node.js · OpenAlex API · D3.js · GitHub Actions · [site no ar](https://pedrogouveia001.github.io/rag-literature-portal/)
-Portal bibliométrico da literatura de Retrieval-Augmented Generation. Um job semanal no GitHub Actions busca os dados na API do OpenAlex, desduplica por DOI e título, roda os testes e publica no GitHub Pages.
+**[sad-mcdm-lib](https://github.com/criterial-br/sad-mcdm-lib)** — Python · Ecossistema [criterial-br](https://github.com/criterial-br) (14+ repositórios)
+Biblioteca unificada de apoio à decisão multicritério (AHP, BWM, BWT, ELECTRE, MACBETH, PROMETHEE, SMARTS/SMARTER, TOPSIS, VIKOR) com Simulação de Monte Carlo e geração de relatórios em PDF, com bindings em [R](https://github.com/criterial-br/sad-mcdm-r), [JavaScript](https://github.com/criterial-br/sad-mcdm-js), [C++](https://github.com/criterial-br/sad-mcdm-cpp), [Julia](https://github.com/criterial-br/sad-mcdm-julia) e [Java](https://github.com/criterial-br/sad-mcdm-java).
 
-**[sad-mcdm-lib](https://github.com/criterial-br/sad-mcdm-lib)** — Python
-Biblioteca unificada de decisão multicritério (AHP, BWM, ELECTRE, MACBETH, PROMETHEE, TOPSIS, VIKOR e outros) com simulação de Monte Carlo e relatório em PDF, com bindings em [R](https://github.com/criterial-br/sad-mcdm-r), [JavaScript](https://github.com/criterial-br/sad-mcdm-js), [C++](https://github.com/criterial-br/sad-mcdm-cpp), [Julia](https://github.com/criterial-br/sad-mcdm-julia) e [Java](https://github.com/criterial-br/sad-mcdm-java).
+**[Cerebrum-IA](https://github.com/pedrogouveia001/Cerebrum-IA)** — Python · FastAPI · SQLite FTS5 · RAG · Pytest
+Sistema de estudo com repetição espaçada (FSRS), RAG local sobre PDFs com busca BM25 e citação de página, e automação estruturada com LLMs.
+
+**[rag-literature-portal](https://github.com/pedrogouveia001/rag-literature-portal)** — JavaScript · OpenAlex API · D3.js · GitHub Actions · [site no ar](https://pedrogouveia001.github.io/rag-literature-portal/)
+Portal bibliométrico automatizado da literatura de Retrieval-Augmented Generation, com pipeline semanal via GitHub Actions, desduplicação por DOI/título e publicação no GitHub Pages.
 
 ---
 
 ### Experiência
 
-**Desenvolvedor Backend & AI Engineer (PJ)** — SaaS B2B sob NDA · jul/2026 – atual
-- APIs REST em Python 3.12/FastAPI com SQLAlchemy 2 assíncrono e isolamento multi-tenant por Row Level Security no PostgreSQL; conformidade com a LGPD.
-- Servidores MCP próprios e fluxos multiagente com Claude Code (subagentes especializados e etapa de revisão independente).
-- Testes unitários e de integração com Pytest contra PostgreSQL real, Docker e deploy na AWS (ECS Fargate, RDS, CloudFront).
+**Engenheiro de Software Backend & Automação de Processos (PJ)** — Produto SaaS B2B Multi-Tenant (contrato sob NDA) · jul/2026 – atual
+- **Migração de legado e arquitetura de dados:** condução da substituição de sistema legado em SQL Server por arquitetura em Python (FastAPI) e PostgreSQL 16 com **35 tabelas e 20 políticas de Row Level Security**, garantindo segregação entre clientes e conformidade com a LGPD.
+- **Auditoria e governança de acesso:** execução de auditoria de controles de permissão com **16 achados**, corrigindo **5 pontos críticos** de validação e migrando o modelo de autorização para matriz de capacidades auditável.
+- **Qualidade, processos e automação:** estruturação de **227 testes automatizados** contra banco real, migração do fluxo de entregas para processo versionado no GitHub (PRs, CODEOWNERS e CI/CD) e pipelines operacionais com LLMs e RAG na AWS.
 
-**Desenvolvedor de Software (P&D)** — CDSID/UFPE · fev/2022 – jul/2026
-- Sistemas de apoio à decisão em Python/Flask e Delphi/IntraWeb com PostgreSQL e MySQL, usados em sessões reais de decisão.
-- Motores numéricos e de otimização: simulação de Monte Carlo, NSGA-II e programação linear com lp_solve.
-- **2 registros de software no INPI:** SADPF (BR512025000931-3, autor principal) e FITradeoff-CB-HE (512025006292-3, coautor).
-- Produção derivada: capítulo na Springer Nature (LNBIP, 2025) · INFORMS Annual Meeting 2024 · 27th International Conference on MCDM 2024 · SBPO.
+**Analista e Desenvolvedor de Sistemas de Apoio à Decisão** — CDSID/UFPE · fev/2022 – jul/2026
+- **Seleção de portfólio (INPI):** coautor e desenvolvedor do **FITradeoff-CB-HE**, motor de seleção de portfólio por razão custo-benefício sob restrições orçamentárias (**Registro INPI 512025006292-3**).
+- **Priorização estratégica (INPI):** autor principal do **SADPF**, sistema de apoio à decisão aplicado a operações da Polícia Federal (**Registro INPI BR512025000931-3**).
+- **Modelagem de risco e otimização:** desenvolvimento de modelos de análise de sensibilidade sob incerteza com Simulação de Monte Carlo, Programação Linear (`lp_solve`) e Algoritmos Genéticos Multiobjetivo (`NSGA-II`).
+- **Entrega corporativa e dados:** reescrita web da plataforma FITradeoff em Python (Flask) e MySQL com importação CSV/XLSX, exportação de relatórios em PDF/CSV, internacionalização PT/EN e migração do banco legado.
 
 ---
 
-### Formação
+### Formação & Certificações
 
-- **Especialização em Engenharia de Software** — em andamento
-- **Engenharia de Produção** — Universidade Federal de Pernambuco (2021 – 2025)
-- **Técnico em Mecânica** — IFPE (2017 – 2022)
+- **Pós-graduação em Engenharia de Software** — Descomplica (Em andamento)
+- **Bacharelado em Engenharia de Produção** — Universidade Federal de Pernambuco (UFPE · 2021 – 2025)
+  *TCC aplicado ao mercado financeiro: Análise multicritério de investimentos no setor bancário — avaliação de 20 bancos sob 11 critérios financeiros.*
+- **Certificação em preparação:** ANBIMA CPA (exame previsto para janeiro de 2027)
+- **Cursos & Certificações:** CS50AI, CS50P, CS50x e CS50SQL (Harvard) · Artificial Intelligence Essentials V2 · Introduction to Cloud Computing · Linux Commands and Shell Scripting (IBM)
 
-**Certificações:** CS50AI, CS50P, CS50x e CS50SQL (Harvard) · Artificial Intelligence Essentials V2 · Introduction to Cloud Computing · Linux Commands and Shell Scripting (IBM)
-
-**Idiomas:** português (nativo) · inglês (leitura e escrita avançadas, conversação intermediária)
+**Idiomas:** Português (nativo) · Inglês (leitura e escrita avançadas, conversação intermediária)
 
 ---
 
